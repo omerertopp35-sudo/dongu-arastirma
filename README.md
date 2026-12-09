@@ -10,6 +10,7 @@ geçmişin kaydıdır, tahmin değildir. Yatırım tavsiyesi değildir.
 | `dongu_1980.py` | backtest #3: 1980 · 2011 · 2026 gümüş tepeleri aynı ölçekte (Dünya Bankası aylık ortalama, 1960→), 1980 faz haritası, bugünü 1980 ve 2011'e hizalama | `sonuclar/dongu_1980/` |
 | `dongu_zamanlama.py` | backtest #4: ay ay karşılaştırma ve zaman esnetme (2026 geçmiş döngüyü kaç kat hızlı oynuyor), mekanik tarih eşlemesi — ağ kullanmaz, `dongu_1980.py` çıktısını okur | `sonuclar/zamanlama/` |
 | `bist_dongu.py` | BIST çalışması adım 1-3: BIST100 TL / $ / reel (TCMB EVDS, 1986→), kurala dayalı kur şokları olay çalışması, BIST $ faz haritası, küresel (EEM, dolar) / Türkiye'ye özgü ayrıştırma. Ham BIST/EVDS verisi yayımlanmaz | `sonuclar/bist/` |
+| `kuresel/kuresel_veri.py` | BIST ile dış piyasalar çalışması için küresel seriler: S&P 500, Nasdaq, VIX, dolar endeksi, EEM, ABD 10 yıl, Brent, altın günlük (1990→); S&P, Nasdaq, VIX, DXY, ES/NQ vadelileri, Brent saatlik (son ~2 yıl). Yalnız küresel seri yazar, BIST verisi repoya girmez. Workflow: `kuresel.yml` | `sonuclar/kuresel/` |
 | `cot_grafik.py` | altın, gümüş, Nasdaq 100, S&P 500, Dow: fonların uzun / kısa / net pozisyonu (üst panel) + ürünün fiyatı (alt panel), belirgin artırma/azaltma haftaları işaretli | `sonuclar/cot/` |
 
 Veri: Yahoo (yfinance), CFTC Socrata ve Dünya Bankası Pink Sheet (aylık emtia fiyatları). BIST çalışması için `EVDS_API_KEY` GitHub secret'ı gerekir; diğerleri anahtarsız çalışır.
