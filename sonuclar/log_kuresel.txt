@@ -1,0 +1,16 @@
+[gunluk] sp500      ^GSPC       9303 satir 1990-01-02 -> 2026-12-09
+[gunluk] nasdaq     ^IXIC       9303 satir 1990-01-02 -> 2026-12-09
+[gunluk] vix        ^VIX        9306 satir 1990-01-02 -> 2026-12-09
+[gunluk] dxy        DX-Y.NYB    9412 satir 1990-01-01 -> 2026-12-09
+[gunluk] eem        EEM         5953 satir 2003-04-14 -> 2026-12-09
+[gunluk] abd10y     ^TNX        9272 satir 1990-01-02 -> 2026-12-09
+[gunluk] brent      BZ=F        4821 satir 2007-07-30 -> 2026-12-09
+[gunluk] altin      GC=F        6595 satir 2000-08-30 -> 2026-12-09
+[saatlik] sp500      ^GSPC       5064 satir 2024-01-16 14:30:00 -> 2026-12-09 18:30:00
+[saatlik] nasdaq     ^IXIC       5064 satir 2024-01-16 14:30:00 -> 2026-12-09 18:30:00
+[saatlik] vix        ^VIX        9955 satir 2024-02-23 09:00:00 -> 2026-12-09 19:00:00
+[saatlik] dxy        DX-Y.NYB   14276 satir 2024-07-21 21:00:00 -> 2026-12-09 19:00:00
+[saatlik] es_vadeli  ES=F       13689 satir 2024-07-21 22:00:00 -> 2026-12-09 19:00:00
+[saatlik] nq_vadeli  NQ=F       13685 satir 2024-07-21 22:00:00 -> 2026-12-09 19:00:00
+[saatlik] brent      BZ=F       13674 satir 2024-07-21 22:00:00 -> 2026-12-09 19:00:00
+bitti: 15 seri, 0 hata
